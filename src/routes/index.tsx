@@ -286,7 +286,9 @@ function Story() {
         </div>
         <div className="flex flex-col justify-center md:col-span-6 md:col-start-7">
           <p className="eyebrow text-muted-foreground">{site.founder.title}</p>
-          <h2 className="mt-6 font-display text-fluid-lg"><MaskLines lines={["Made by hands,", "not factories."]} /></h2>
+<h2 className="mt-6 font-fraunces text-fluid-lg">
+  <MaskLines lines={["Made by hands,", "not factories."]} />
+</h2>
           <Reveal className="mt-8 max-w-md space-y-5 text-muted-foreground">
             <p className="dropcap">{site.name} began with a simple idea: a bag should be as thoughtful on the inside as it is lovely on the outside. Every piece starts with a fabric we fall for — gingham, florals, paisley, a good dark denim — and ends with pockets in all the right places.</p>
             <p>Each bag is cut, quilted and stitched by hand in small batches, so every one carries a little of the person who made it.</p>

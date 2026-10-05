@@ -8,6 +8,19 @@
 @import "@fontsource-variable/fraunces/opsz-italic.css";
 @import "@fontsource-variable/hanken-grotesk/index.css";
 /* Caveat is only used for short handwritten notes, so ship a Basic-Latin subset (~75KB → small). */
+@font-face {
+  font-family: "Caveat";
+  src: url("/src/assets/fonts/caveat-basic.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.font-script {
+  font-family: "Caveat", cursive;
+  font-weight: 500;
+  letter-spacing: -0.015em;
+}
 
 /* Fraunces' latin-ext file is ~50KB and is only needed for the rupee sign — a tiny ₹-only font replaces it. */
 @font-face {

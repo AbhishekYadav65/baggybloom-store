@@ -286,7 +286,7 @@ function Story() {
         </div>
         <div className="flex flex-col justify-center md:col-span-6 md:col-start-7">
           <p className="eyebrow text-muted-foreground">{site.founder.title}</p>
-<h2 className="mt-6 font-fraunces text-fluid-lg">
+<h2 className="mt-6 font-script text-fluid-lg leading-[0.96]">
   <MaskLines lines={["Made by hands,", "not factories."]} />
 </h2>
           <Reveal className="mt-8 max-w-md space-y-5 text-muted-foreground">

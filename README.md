@@ -1,7 +1,10 @@
 # BaggyBloom
 
-Handmade quilted bags — *Bloom with every bag.* A frontend-only storefront built with
-TanStack Start, React 19, Tailwind CSS v4 and Motion.
+A storefront for handmade quilted bags, built with TanStack Start, React 19, Tailwind CSS 4 and Motion. Front end only.
+
+[View the live site](https://blood-the-baggy.vercel.app)
+
+![BaggyBloom logo](public/og.jpg)
 
 ## Develop
 

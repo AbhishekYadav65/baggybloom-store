@@ -114,7 +114,7 @@ export function Footer() {
         className="relative mt-24 whitespace-nowrap px-4 text-center font-display text-[10.4vw] leading-[0.9] text-pink"
         initial={{ y: "40%" }} whileInView={{ y: "8%" }} viewport={{ once: true }} transition={{ duration: 1.5, ease: [0.22, 1, 0.36, 1] }}
       >
-        Bloom with <em>every</em> bag.
+        Joy in <em>every</em> bag.
       </motion.p>
       <div className="relative flex justify-between px-5 md:px-10 py-6 text-xs text-ivory/40 border-t border-ivory/10">
         <span>© {new Date().getFullYear()} {site.name}. Made slowly, by hand.</span>

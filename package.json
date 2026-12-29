@@ -1,5 +1,5 @@
 {
-  "name": "baggybloom",
+  "name": "willowtote",
   "private": true,
   "sideEffects": false,
   "type": "module",
@@ -97,5 +97,5 @@
     "vite": "8.1.5",
     "vitest": "^4.1.10"
   },
-  "description": "BaggyBloom \u2014 handmade quilted bags. Bloom with every bag."
+  "description": "WillowTote \u2014 handmade quilted bags. A little joy in every bag."
 }

@@ -111,7 +111,7 @@ function Hero() {
         <motion.div style={{ y: textY, opacity: textO }} className="relative z-10 mx-auto flex h-full max-w-[1600px] flex-col justify-center px-5 pt-16 md:px-10 md:pt-0">
           <p className="eyebrow mb-6 text-muted-foreground md:mb-8">Handmade quilted bags</p>
           <h1 className="font-display text-fluid-hero md:max-w-[8ch]">
-            <MaskLines lines={["Bloom with"]} />
+            <MaskLines lines={["Little joys in"]} />
             <MaskLines lines={["every bag."]} className="italic text-denim" delay={0.18} />
           </h1>
           <div className="mt-8 flex flex-col gap-7 md:mt-10 md:flex-row md:items-center md:gap-8">
@@ -145,7 +145,7 @@ function Hero() {
         <div className="absolute bottom-10 right-10 z-30 hidden md:block">
           <svg viewBox="0 0 120 120" className="h-28 w-28 animate-spin-slow" aria-hidden>
             <defs><path id="c" d="M60,60 m-46,0 a46,46 0 1,1 92,0 a46,46 0 1,1 -92,0" /></defs>
-            <text className="fill-ink" style={{ fontSize: 10.5, letterSpacing: "0.32em" }}><textPath href="#c">HANDMADE • QUILTED • BLOOM • </textPath></text>
+            <text className="fill-ink" style={{ fontSize: 10.5, letterSpacing: "0.32em" }}><textPath href="#c">HANDMADE • QUILTED • LOVED • </textPath></text>
           </svg>
         </div>
         {/* thread */}
@@ -279,7 +279,7 @@ function Story() {
         <div className="md:col-span-5 md:col-start-1 [perspective:1400px]">
           <motion.figure style={{ rotate: frameR }} className="mx-auto max-w-md rounded-sm bg-ivory p-3 pb-14 shadow-print">
             <div className="relative aspect-[4/5] overflow-hidden rounded-[1px]">
-              <motion.img style={{ y, scale: 1.18 }} src={images.founder} alt={`${name || "The founder"} of ${site.name}, in a vintage-styled portrait`} loading="lazy" className="h-full w-full object-cover object-[50%_30%]" />
+              <motion.img style={{ y, scale: 1.18 }} src={images.founder} alt="Hands sewing linen with a needle and thread" loading="lazy" className="h-full w-full object-cover object-[50%_50%]" />
             </div>
             <figcaption className="absolute inset-x-0 bottom-3 text-center font-hand text-2xl text-denim">{name ? `${name}, ${site.name}` : `The hands behind ${site.name}`}</figcaption>
           </motion.figure>
@@ -404,11 +404,11 @@ function Promise() {
   const q = [
     { n: "01", h: "Organised inside.", p: "Slip pockets, zip pockets, laptop straps and bottle sleeves — the inside is designed as carefully as the outside." },
     { n: "02", h: "Quilted for softness.", p: "Puffy, padded and made to be loved, in fabrics chosen for how they look and how they feel." },
-    { n: "03", h: "Made by hand.", p: "Cut, quilted and finished in small batches, with a little woven BaggyBloom label stitched on." },
+    { n: "03", h: "Made by hand.", p: "Cut, quilted and finished in small batches, with a little woven WillowTote label stitched on." },
   ];
   return (
     <section className="bg-pink/40 py-28">
-      <p className="eyebrow mb-10 px-5 md:px-10">The BaggyBloom promise</p>
+      <p className="eyebrow mb-10 px-5 md:px-10">The WillowTote promise</p>
       <div className="no-scrollbar flex snap-x gap-10 overflow-x-auto px-5 pb-6 md:px-10">
         {q.map((t) => (
           <figure key={t.n} className="min-w-[85vw] snap-start md:min-w-[40vw]">

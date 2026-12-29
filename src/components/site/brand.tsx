@@ -7,7 +7,7 @@ export const BagMark = ({ className = "" }: { className?: string }) => (
   <img src={mark} alt="" width={356} height={435} className={className} />
 );
 export const Wordmark = ({ className = "" }: { className?: string }) => (
-  <img src={wordmark} alt="BaggyBloom" width={732} height={128} className={className} />
+  <img src={wordmark} alt="WillowTote" width={732} height={128} className={className} />
 );
 
 /** Logo art rendered as a mask so it can take any colour (e.g. on the dark footer). */
